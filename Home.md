@@ -27,15 +27,6 @@
 - **[Database Schema](Database-Schema)** - Sơ đồ cơ sở dữ liệu
 - **[API Documentation](API-Documentation)** - Tài liệu API endpoints
 
-### 💻 Development
-- **[Setup Guide](Setup-Guide)** - Hướng dẫn cài đặt môi trường
-- **[Coding Conventions](Coding-Conventions)** - Quy ước lập trình
-- **[Testing Strategy](Testing-Strategy)** - Chiến lược kiểm thử
-
-### 🚀 Deployment
-- **[Deployment Guide](Deployment-Guide)** - Hướng dẫn triển khai
-- **[CI/CD Pipeline](CI-CD-Pipeline)** - Quy trình CI/CD
-
 ---
 
 ## 🎯 Tổng quan Dự án
@@ -215,23 +206,12 @@ NestJS 10 (Express Platform)
 ### Cho Product Managers / Designers
 1. Đọc [MVP Features](MVP-Features) để hiểu ưu tiên tính năng
 2. Xem [User Flows](User-Flows) để hiểu hành trình người dùng
-3. Tham khảo [Features Overview](Features-Overview) để nắm toàn bộ chức năng
+3. Tham khảo [Technical Architecture](Technical-Architecture) để nắm kiến trúc hệ thống
 
-### Cho Developers
-1. Bắt đầu với [Setup Guide](Setup-Guide) để cài đặt môi trường
-2. Đọc [Technical Architecture](Technical-Architecture) để hiểu kiến trúc
-3. Tham khảo [API Documentation](API-Documentation) khi phát triển
-4. Tuân thủ [Coding Conventions](Coding-Conventions) khi code
-
-### Cho Testers / QA
-1. Xem [User Flows](User-Flows) để hiểu test scenarios
-2. Đọc [Testing Strategy](Testing-Strategy) để biết chiến lược
-3. Tham khảo [API Documentation](API-Documentation) cho API testing
-
-### Cho DevOps
-1. Đọc [Deployment Guide](Deployment-Guide) để triển khai
-2. Xem [CI/CD Pipeline](CI-CD-Pipeline) để hiểu workflow
-3. Theo dõi [Technical Architecture](Technical-Architecture) cho infrastructure
+### Cho Developers / Technical Team
+1. Đọc [Technical Architecture](Technical-Architecture) để hiểu kiến trúc tổng thể
+2. Xem [User Flows](User-Flows) để hiểu nghiệp vụ và luồng xử lý
+3. Tham khảo [MVP Features](MVP-Features) để biết roadmap và ưu tiên
 
 ---
 

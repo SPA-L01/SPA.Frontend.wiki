@@ -233,48 +233,6 @@ NestJS 10 (Express Platform)
 
 ---
 
-## 🔗 Quick Links
-
-### Repositories
-- **Frontend:** [SPA.Frontend](https://github.com/SPA-L01/SPA.Frontend)
-- **Backend:** [SPA.Backend](https://github.com/SPA-L01/SPA.Backend)
-
-### Documentation
-- **API Base URL:** `http://localhost:3000/api/v1`
-- **Swagger UI:** `/api/v1/docs`
-- **Database ERD:** [View on dbdiagram.io](https://dbdiagram.io/)
-
-### Resources
-- **Figma Design:** (link nếu có)
-- **Google Drive:** [Tài liệu dự án](https://drive.google.com/)
-- **Demo Video:** (link nếu có)
-
----
-
-## 📖 How to Use This Wiki
-
-### Cho Product Managers / Designers
-1. Đọc [MVP Features](MVP-Features) để hiểu ưu tiên tính năng
-2. Xem [User Flows](User-Flows) để hiểu hành trình người dùng
-3. Tham khảo [Technical Architecture](Technical-Architecture) để nắm kiến trúc hệ thống
-
-### Cho Developers / Technical Team
-1. Đọc [Technical Architecture](Technical-Architecture) để hiểu kiến trúc tổng thể
-2. Xem [User Flows](User-Flows) để hiểu nghiệp vụ và luồng xử lý
-3. Tham khảo [MVP Features](MVP-Features) để biết roadmap và ưu tiên
-
----
-
-## 🤝 Contributing
-
-Dự án này được phát triển bởi nhóm L01 - Smart Parking App cho môn **Phát triển Ứng dụng Trên Thiết bị Di động (CO3043)** tại Đại học Bách Khoa TP.HCM.
-
-Mọi đóng góp, góp ý xin gửi về:
-- Email nhóm: spa.parking.l01@gmail.com
-- GitHub Issues: [SPA.Frontend/issues](https://github.com/SPA-L01/SPA.Frontend/issues)
-
----
-
 ## 📜 License
 
 © 2026 L01 Smart Parking App - All Rights Reserved

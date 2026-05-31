@@ -29,11 +29,18 @@
 
 ---
 
-## 🎯 Tổng quan Dự án
+## 🎯 Tổng quan Dự án (Project Overview)
 
-### Giới thiệu
+**Tên dự án:** Smart Parking Application (SPA Mobile)  
+**Slogan:** *"Đỗ xe thông minh, hành trình thảnh thơi"*  
 
-**Smart Parking Application (SPA)** là ứng dụng di động giúp người dùng tìm kiếm, đặt chỗ và thanh toán phí đỗ xe một cách nhanh chóng và tiện lợi tại Thành phố Hồ Chí Minh.
+### Mục đích (Purpose)
+Xây dựng một nền tảng ứng dụng di động kết nối người lái xe với các bãi đỗ xe trên toàn thành phố. Giúp giải quyết bài toán khó khăn trong việc tìm kiếm bãi đỗ xe trống, giảm thiểu ùn tắc giao thông, và mang lại trải nghiệm thanh toán không tiền mặt mượt mà, tiện lợi.
+
+### Mục tiêu (Objectives)
+- **Cho người dùng (Tài xế):** Tìm kiếm và đặt chỗ đỗ xe nhanh chóng dưới 1 phút. Cung cấp thông tin giá cả minh bạch và thanh toán tiện lợi qua các ví điện tử.
+- **Cho chủ bãi đỗ:** Tối ưu hoá công suất sử dụng bãi đỗ, quản lý doanh thu tự động và minh bạch thông qua hệ thống quản lý.
+- **Về mặt kỹ thuật:** Xây dựng hệ thống backend chịu tải cao với NestJS, app mobile mượt mà với React Native, đảm bảo tính bảo mật và khả năng mở rộng.
 
 ### Vấn đề giải quyết
 
@@ -51,6 +58,35 @@ Tại các siêu đô thị như TP.HCM, với lượng phương tiện cá nhâ
 ✅ **Thanh toán điện tử:** Ví điện tử tích hợp, tự động trừ tiền  
 ✅ **Minh bạch:** Biết trước giá, thời gian, vị trí chính xác  
 ✅ **Tích hợp IoT/AI:** Camera AI nhận diện biển số, tự động check-in (tương lai)
+
+---
+
+## 📊 Nghiên cứu thị trường (Market Research)
+
+### 1. Phân tích sản phẩm tương tự
+
+Dưới đây là bảng phân tích 5 ứng dụng/sản phẩm có tính năng tương tự trên thị trường (tập trung vào thị trường Việt Nam và ứng dụng phổ biến).
+
+| Tiêu chí | MyParking | iParking | VETC (Tính năng gửi xe) | Eparking | Parkopedia |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Tìm kiếm bãi đỗ** | Tốt (Mạng lưới Viettel) | Khá (Tập trung Hà Nội) | Cơ bản | Khá | Rất tốt (Toàn cầu) |
+| **Đặt chỗ trước** | Không hỗ trợ rõ ràng | Có | Không | Có | Chỉ thông tin, ít đặt chỗ ở VN |
+| **Thanh toán Online** | ViettelPay, Bank | Thẻ cào, Bank | Ví VETC | Momo, Bank | Tùy bãi (nước ngoài) |
+| **Nhận diện biển số (ALPR)** | Không có tích hợp app | Có ở một số bãi | Tích hợp sâu RFID | Nhận diện tự động | Không |
+| **UX/UI** | Cũ, hơi phức tạp | Khá cũ | Hiện đại nhưng nhồi nhét | Hiện đại | Mang tính thông tin nhiều hơn |
+| **Đối tượng** | Đa dạng | Ô tô | Xe ô tô đã dán Etag | Ô tô / Xe máy | Ô tô (Quốc tế) |
+
+### 2. Cơ hội và Khoảng trống thị trường (Market Gap)
+
+Từ bảng phân tích trên, dự án **Smart Parking Application (SPA Mobile)** nhận thấy các cơ hội và khoảng trống sau:
+
+1. **UX/UI Trải nghiệm người dùng:** Đa số các app hiện tại (trừ một số app mới) có giao diện khá cũ, khó thao tác khi đang lái xe. Cơ hội cho SPA là tạo ra giao diện tối giản, **Dark Mode** hiện đại, luồng đặt chỗ (book) cực kỳ nhanh chỉ với 2-3 chạm.
+
+2. **Hệ sinh thái Thanh toán đa dạng:** Thay vì ép người dùng dùng một ví cụ thể, SPA sẽ mở rộng tích hợp trực tiếp **Momo, ZaloPay, VNPay** và thẻ tín dụng, tạo sự tiện lợi tối đa.
+
+3. **Đánh giá và Review thực tế:** Thiếu hụt hệ thống review chất lượng bãi đỗ (có bóng râm không, bảo vệ có nhiệt tình không, an ninh không). SPA sẽ đưa hệ thống Review vào để tăng độ tin cậy.
+
+4. **Tích hợp linh hoạt với phần cứng:** Thay vì yêu cầu thay toàn bộ phần cứng bãi đỗ, SPA có thể cung cấp ứng dụng cho nhân viên bãi đỗ (Staff App) để quản lý mã QR, giúp bãi đỗ nhỏ lẻ cũng có thể tham gia hệ thống dễ dàng (mô hình Uber cho bãi đỗ xe).
 
 ---
 

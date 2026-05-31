@@ -90,6 +90,20 @@ Từ bảng phân tích trên, dự án **Smart Parking Application (SPA Mobile)
 
 ---
 
+## 💼 Business Model Canvas
+
+Dưới đây là Mô hình kinh doanh của **Smart Parking Application (SPA Mobile)** được trình bày dưới dạng bảng:
+
+| 🤝 **Key Partners** (Đối tác chính) | ⚙️ **Key Activities** (Hoạt động chính) | 🎁 **Value Propositions** (Giá trị cốt lõi) | ❤️ **Customer Relationships** (Quan hệ KH) | 🎯 **Customer Segments** (Phân khúc KH) |
+| :--- | :--- | :--- | :--- | :--- |
+| - Chủ bãi đỗ xe (tư nhân, tòa nhà, TTTM)<br>- Cổng thanh toán (Momo, VNPay, ZaloPay)<br>- Đơn vị cung cấp bản đồ (Google Maps / Mapbox)<br>- Đơn vị cung cấp thiết bị IoT/Camera (nếu mở rộng) | - Phát triển & Bảo trì nền tảng App/Web<br>- Xây dựng mạng lưới bãi đỗ (Sales/Marketing)<br>- Hỗ trợ khách hàng và xử lý sự cố<br>- Quản lý giao dịch thanh toán | **Dành cho Tài xế:**<br>- Tìm chỗ đỗ nhanh, tiết kiệm thời gian.<br>- Minh bạch giá cả, không sợ chặt chém.<br>- Thanh toán không tiền mặt tiện lợi.<br><br>**Dành cho Chủ bãi:**<br>- Tăng công suất lấp đầy bãi.<br>- Quản lý doanh thu tự động, chống thất thoát.<br>- Tiết kiệm chi phí nhân sự. | - Hỗ trợ qua App (Chat/Hotline 24/7)<br>- Tự động hóa trải nghiệm (Self-service)<br>- Chương trình thành viên, ưu đãi tích điểm (Loyalty)<br>- Hệ thống Đánh giá & Phản hồi | - **Tài xế:** Người sở hữu ô tô cá nhân ở các thành phố lớn (Hà Nội, TP.HCM), nhân viên văn phòng cần gửi xe theo tháng/ngày.<br>- **Chủ bãi đỗ:** Các bãi đỗ tự phát, bãi đỗ bệnh viện, trường học, chung cư, TTTM muốn số hóa quản lý. |
+| | 💎 **Key Resources** (Nguồn lực chính) | | 🌍 **Channels** (Kênh phân phối) | |
+| | - Nền tảng công nghệ (App Mobile, Backend Server)<br>- Dữ liệu bản đồ & bãi đỗ (Database)<br>- Đội ngũ Kỹ sư phần mềm & Sales | | - Chợ ứng dụng (App Store, Google Play)<br>- Mạng xã hội (Facebook, TikTok Ads)<br>- Tiếp thị trực tiếp (B2B cho chủ bãi đỗ)<br>- SEO / Website | |
+| 💰 **Cost Structure** (Cấu trúc chi phí) | | | | 💵 **Revenue Streams** (Dòng doanh thu) |
+| - Chi phí server, cloud (AWS, Google Maps API)<br>- Lương nhân sự (Dev, Sales, CSKH)<br>- Chi phí Marketing & Khuyến mãi (User Acquisition)<br>- Phí giao dịch của cổng thanh toán | | | | - **Phí hoa hồng (Commission):** Chiết khấu % trên mỗi giao dịch đặt chỗ thành công.<br>- **Gói đăng ký (Subscription):** Bán gói phần mềm quản lý cho Chủ bãi đỗ (SaaS).<br>- **Quảng cáo (Ads):** Hiển thị quảng cáo các dịch vụ chăm sóc xe trên App. |
+
+---
+
 ## 🎨 Tính năng Chính
 
 ### 🔐 1. Xác thực & Bảo mật
